@@ -13,9 +13,9 @@
 <script setup>
 import NavbarComponent from "@/components/NavbarComponent.vue";
 import { usePage } from "@inertiajs/vue3";
-import { ref } from "vue";
+import { ref, watch } from "vue";
 
-
+const page = usePage();
 const success = ref(null);
 const error = ref(null);
 
@@ -34,7 +34,7 @@ watch(
   },
   { immediate: true }
 );
-const page = usePage();
+
 
 </script>
 <style scoped>
